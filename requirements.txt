@@ -1,0 +1,8 @@
+sentence-transformers
+chromadb
+numpy
+langchain
+langgraph
+langchain-groq
+langchain-community
+python-dotenv
